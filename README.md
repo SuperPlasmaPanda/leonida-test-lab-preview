@@ -2,7 +2,7 @@
 
 A preview for testing. It isn't finished. Its numbers can't be compared with the finished version.
 
-**[Download](https://github.com/SuperPlasmaPanda/leonida-test-lab-preview/raw/main/leonida-test-lab-3.2.0-preview-linux-x64.tar.gz)** (53 MB, 64-bit Linux)
+**[Download](https://github.com/SuperPlasmaPanda/leonida-test-lab-preview/raw/main/leonida-test-lab-3.2.0-preview-linux-x64.tar.gz)** (56 MB, 64-bit Linux). Nothing else to install.
 
 ## How to start
 
@@ -12,7 +12,7 @@ A preview for testing. It isn't finished. Its numbers can't be compared with the
 4. Add a build made for Linux, such as nativ64. Windows builds don't run on Linux.
 5. Run one benchmark, then try Play.
 
-To play recorded videos inside the Test Lab, install `ffmpeg` from your system's software store. Everything else works without it.
+Recorded videos (H.264 and VP9) play without installing anything: a small FFmpeg comes with the Test Lab.
 
 ## Something wrong?
 
@@ -23,4 +23,8 @@ Nothing is sent by itself. Newer AMD cards and Intel cards haven't been tried ye
 
 ## Check the download
 
-SHA-256: `b2d5fe3f48d86dce4fe7a473ab85a46a3f3a970e556d5c0061312ae96af57124`
+SHA-256: `6a567b058506aba9c9c5120bd5f18a77b3f3212f6fab27dd094462a0db3f24a1`
+
+## FFmpeg
+
+The Test Lab uses code of [FFmpeg](https://ffmpeg.org), licensed under the [LGPL 2.1 or later](https://www.gnu.org/licenses/old-licenses/lgpl-2.1.html). FFmpeg belongs to its makers. Its unchanged source is [here](https://github.com/SuperPlasmaPanda/leonida-test-lab-preview/raw/main/ffmpeg-9.1.tar.xz), and `ffmpeg-build.sh` shows how it was built. You don't need either of them to use the Test Lab.
